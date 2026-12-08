@@ -5,11 +5,9 @@ site:
 
 # Challenge board
 ::::{grid} 1 
-<!-- :class: col-page-right -->
 
 :::{grid-item-card} 
 :header: **Random Exercise Generator**
-<!-- <span class="text-gradient" style="font-weight:bold;"><em>Write a program that  ..</em></span> -->
 
 ```{anywidget} random-question.mjs
 :css: ./random-question.css
@@ -147,45 +145,3 @@ site:
 ::::
 :::::
 ::::::
-
-
-<!-- :::{card}
-:header: **New Card**
-:link: ./a-study-with-strings
-:class-header: 
-
-<span class="tag array">arrays</span>
-<span class="tag plots">plots</span>
-<span class="tag str">str</span>
-<span class="tag loops">loops</span>
-<span class="tag ifs">if statements</span>
-<span class="tag neuro">neuro</span>
-<span class="tag cryptography">cryptography</span>
-::: -->
-
-
-
-<!-- 
-- [ ] str
-- [ ] list
-- [ ] dict
-- [ ] arrays
-- [ ] tuple
- -->
-
-<!-- Here's some <span class="text-gradient" style="font-weight:bold;">span <em>styled</em></span> content
-
-```{note}
-:class: text-gradient
-I'm _very stylish_.
-```
-
-:::{div}
-:class: tag str
-Test
-::: -->
-
-
-<!-- <div class="text-gradient" style="font-weight: bold;">Here's my <em>div</em></div>
-
-Here's some <span class="text-gradient" style="font-weight:bold;">span <em>styled</em></span> content -->
