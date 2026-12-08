@@ -67,6 +67,7 @@ site:
 <span class="tag list">lists</span>
 <span class="tag str">str</span>
 :::
+
 ::::
 :::::
 
@@ -80,6 +81,25 @@ site:
 <span class="tag list">lists</span>
 <span class="tag str">str</span>
 :::
+
+:::{grid-item-card} 
+:link: ./neuro-signal-02 
+:header: <span style = "color : #3803e4; font-weight:bold;">Neuro Signal Quest 2</span>
+
+<span class="tag array">arrays</span>
+<span class="tag plots">plots</span>
+<span class="tag neuro">neuro</span>
+:::
+
+
+:::{grid-item-card} 
+:link: ./linear-algebra-01 
+:header: <span style = "color : #3803e4; font-weight:bold;">Linear Algebra 1</span>
+
+<span class="tag array">arrays</span>
+<span class="tag plots">plots</span>
+<span class="tag neuro">neuro</span>
+:::
 ::::
 :::::
 
@@ -92,6 +112,14 @@ site:
 <span class="tag array">arrays</span>
 <span class="tag list">lists</span>
 <span class="tag str">str</span>
+:::
+:::{grid-item-card} 
+:link: ./linear-algebra-02 
+:header: <span style = "color : #3803e4; font-weight:bold;">Linear Algebra 2</span>
+
+<span class="tag array">arrays</span>
+<span class="tag plots">plots</span>
+<span class="tag neuro">neuro</span>
 :::
 ::::
 :::::
