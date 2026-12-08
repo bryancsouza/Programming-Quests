@@ -66,6 +66,9 @@ project:
                 title: Filtering and data manipulation
               - file: content/neuro-signal-02.ipynb 
                 title: Event Related Potentials
+              - file: content/neuro-signal-03.ipynb 
+                hidden: true
+                title: Fourier Transform
           - title: Linear Algebra
             children:
               - file: content/linear-algebra-01.ipynb 
