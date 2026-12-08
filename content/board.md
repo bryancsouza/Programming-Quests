@@ -76,30 +76,19 @@ site:
 :::
 
 :::{grid-item-card} 
-:header: <span style = "color : #d4aa02; font-weight:bold;">Cryptography 2</span>
-:link: ./cryptography-02-landing
-<span class="tag array">arrays</span>
-<span class="tag list">lists</span>
-<span class="tag str">str</span>
-:::
-
-
-:::{grid-item-card} 
 :link: ./linear-algebra-01 
 :header: <span style = "color : #426116; font-weight:bold;">Linear Algebra 1</span>
 
 <span class="tag array">arrays</span>
 <span class="tag plots">plots</span>
-<span class="tag neuro">neuro</span>
 :::
 
 :::{grid-item-card} 
-:header: <span style = "color : #6c8308; font-weight:bold;">A Study with Strings</span>
+:header: <span style = "color : #6c8308; font-weight:bold;">Math Puzzles 1</span>
 :link: ./math-puzzles-01
 <span class="tag array">str</span>
 <span class="tag loops">loops</span>
 <span class="tag ifs">if statements</span>
-<span class="tag recursion">neuro</span>
 :::
 ::::
 :::::
@@ -107,20 +96,13 @@ site:
 :::::{tab-item} Intermediate 2
 :sync: week3
 ::::{grid} 1 1 2 3
-:::{grid-item-card} 
-:header: <span style = "color : #d4aa02; font-weight:bold;">Cryptography 3</span>
-:link: ./cryptography-03-landing
-<span class="tag array">arrays</span>
-<span class="tag list">lists</span>
-<span class="tag str">str</span>
-:::
+
 :::{grid-item-card} 
 :link: ./linear-algebra-02 
 :header: <span style = "color : #426116; font-weight:bold;">Linear Algebra 2</span>
 
 <span class="tag array">arrays</span>
 <span class="tag plots">plots</span>
-<span class="tag neuro">neuro</span>
 :::
 
 :::{grid-item-card} 
@@ -132,6 +114,14 @@ site:
 <span class="tag neuro">neuro</span>
 :::
 
+
+:::{grid-item-card} 
+:header: <span style = "color : #d4aa02; font-weight:bold;">Cryptography 2</span>
+:link: ./cryptography-02-landing
+<span class="tag array">arrays</span>
+<span class="tag list">lists</span>
+<span class="tag str">str</span>
+:::
 ::::
 :::::
 
@@ -139,12 +129,20 @@ site:
 :sync: week4
 ::::{grid} 1 1 2 3
 :::{grid-item-card} 
-:header: <span style = "color : #6c8308; font-weight:bold;">A Study with Strings</span>
+:header: <span style = "color : #6c8308; font-weight:bold;">Math Puzzles 2</span>
 :link: ./math-puzzles-02
 <span class="tag array">str</span>
 <span class="tag loops">loops</span>
 <span class="tag ifs">if statements</span>
-<span class="tag recursion">neuro</span>
+<span class="tag recursion">recursion</span>
+:::
+
+:::{grid-item-card} 
+:header: <span style = "color : #d4aa02; font-weight:bold;">Cryptography 3</span>
+:link: ./cryptography-03-landing
+<span class="tag array">arrays</span>
+<span class="tag list">lists</span>
+<span class="tag str">str</span>
 :::
 ::::
 :::::
