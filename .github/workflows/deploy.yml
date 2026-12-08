@@ -54,6 +54,7 @@ jobs:
         run: jupyter book build --pdf
       - name: Build HTML Assets
         run: |
+          export BASE_URL="/Programming-Quests"
           echo $JUPYTER_CONFIG_DIR
           mkdir -p .jupyter
           touch .jupyter/jupyter_server_config.py
