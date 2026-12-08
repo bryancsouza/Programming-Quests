@@ -48,7 +48,7 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r ./requirements.txt
       - name: Setup Typst
-        uses: typst-community/setup-typst@v5
+        uses: typst-community/setup-typst@v4
 
       - name: Build PDF Assets
         run: jupyter book build --pdf
